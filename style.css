@@ -189,7 +189,7 @@ img{display:block;max-width:100%}
 /* ---------- statement ---------- */
 .state{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;padding:clamp(calc(100 * var(--U)),14vw,calc(220 * var(--U))) var(--pad);background:var(--ink);color:var(--paper)}
 .state-k{font-size:calc(14 * var(--U));color:rgba(243,243,239,.55);margin:0 0 calc(32 * var(--U))}
-.state-t{margin:0;max-width:22em;font-family:var(--serif-h);font-weight:400;font-stretch:75%;font-size:clamp(calc(22 * var(--U)),2.9vw,calc(44 * var(--U)));line-height:1.55;letter-spacing:-.01em;text-wrap:pretty}
+.state-t{margin:0;max-width:22em;font-family:var(--serif-h);font-weight:400;font-stretch:75%;font-size:clamp(calc(21 * var(--U)),2.76vw,calc(42 * var(--U)));line-height:1.55;letter-spacing:-.01em;text-wrap:pretty}
 .state-t .ch{opacity:.14}
 .state-sig{display:flex;gap:calc(40 * var(--U));flex-wrap:wrap;margin-top:calc(56 * var(--U));font-size:calc(14 * var(--U));color:rgba(243,243,239,.6)}
 .state-sig b{display:block;font-family:var(--serif-en);font-weight:400;font-size:clamp(calc(40 * var(--U)),5vw,calc(72 * var(--U)));line-height:1;color:var(--paper)}
@@ -285,7 +285,7 @@ img{display:block;max-width:100%}
 .about{background:var(--paper)}
 .ab-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:clamp(calc(32 * var(--U)),6vw,calc(120 * var(--U)))}
 .ab-side{position:sticky;top:calc(110 * var(--U));align-self:start}
-.ab-side h2{margin:0 0 calc(28 * var(--U));font-family:var(--serif-h);font-weight:680;font-stretch:70%;font-size:clamp(calc(40 * var(--U)),5vw,calc(76 * var(--U)));line-height:1.05}
+.ab-side h2{margin:0 0 calc(28 * var(--U));font-family:var(--serif-h);font-weight:680;font-stretch:70%;font-size:clamp(calc(36 * var(--U)),4.45vw,calc(68 * var(--U)));line-height:1.05}
 .ab-side p{margin:0 0 calc(28 * var(--U));max-width:26em;font-size:calc(16 * var(--U));line-height:1.85;color:#3C3D42}
 .btn{display:inline-flex;align-items:center;gap:calc(12 * var(--U));min-height:calc(52 * var(--U));padding:0 calc(26 * var(--U));border-radius:calc(99 * var(--U));background:var(--ink);color:var(--paper);font-size:calc(15 * var(--U));font-weight:400;position:relative;overflow:hidden;isolation:isolate}
 .btn::before{content:"";position:absolute;inset:0;background:var(--ikb);border-radius:inherit;transform:translateY(101%);transition:transform .6s var(--ease);z-index:-1}
@@ -417,13 +417,13 @@ img{display:block;max-width:100%}
   .feat.v-film{min-height:0;padding-top:calc(96 * var(--U))}
   .feat.v-film .head{gap:calc(51.84 * var(--U))}
   .fi-t{font-size:calc(39 * var(--U))}
-  .state{padding:calc(201.6 * var(--U)) var(--pad)}
-  .state-t{font-size:calc(41.76 * var(--U))}
+  .state{padding:calc(166 * var(--U)) var(--pad) calc(120 * var(--U))}
+  .state-t{font-size:calc(39.76 * var(--U))}
   .state-sig b{font-size:calc(72 * var(--U))}
   .row-t{font-size:calc(39 * var(--U))}
   .ri-t{font-size:calc(39 * var(--U))}
   .ab-grid{gap:calc(86.4 * var(--U))}
-  .ab-side h2{font-size:calc(72 * var(--U))}
+  .ab-side h2{font-size:calc(64 * var(--U))}
   .contact{padding:calc(48.96 * var(--U)) 0 calc(22 * var(--U))}
   .ct-k{font-size:calc(28 * var(--U))}
   .marq{margin:calc(36 * var(--U)) 0;font-size:calc(100.8 * var(--U))}
@@ -445,6 +445,9 @@ img{display:block;max-width:100%}
 @media(min-width:861px){.feat.v-film .head{transform:translateY(calc(18 * var(--U)))}#index .head{transform:translateY(calc(10 * var(--U)))}}
 /* the work title blocks under the film and the record rack sit a little higher, the same distance from the bottom in both */
 @media(min-width:861px){.feat.v-film .film-info,#index .rack-info{transform:translateY(calc(-14 * var(--U)))}}
+
+/* artist statement: the statement text sits midway between the bottom of the top menu (Work / Index / About / Contact, 46 units down) and the bottom of the screen; the small label stays just above it */
+.state-t{margin-bottom:calc(57 * var(--U))}
 
 /* ---------- easter egg: the door into /cyber ---------- */
 @font-face{font-family:CyMono;src:url(cyber/fonts/share-tech-mono-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
