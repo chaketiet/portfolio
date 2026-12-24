@@ -1,0 +1,83 @@
+{
+  "role": "Artist & Designer",
+  "heroIntro": "New York based artist and designer from Parsons Design & Technology. I use interactive installations, games, film and printmaking to explore how technology shapes perception, emotion and connection.",
+  "featuredIntro": "Six works, drawn from the newest and the most fully realized.",
+  "statement": "My work explores how technology shapes human perception, emotion and agency, creating experiences where digital systems meet material sensibility. Through playful interaction and experimental interfaces, I ask how we find connection and meaning in a world increasingly mediated by screens.",
+  "indexIntro": "Filter by category, and switch between covers and a list on the right.",
+  "aboutIntro": "I’m Xuanke Han, a New York based artist and designer and a graduate of Parsons School of Design in Design & Technology. My work moves between interactive media, game design, the web, printmaking and photography, and I like to think about the systems on the screen and the materials in the hand together.",
+  "skills": [
+    {
+      "title": "Programming & Interactive Media",
+      "text": "HTML / CSS, JavaScript, C#, Unity, Arduino Uno"
+    },
+    {
+      "title": "Design & Visual Communication",
+      "text": "Photoshop, Illustrator, InDesign, After Effects, Premiere Pro, Lightroom Classic"
+    },
+    {
+      "title": "3D & Digital Fabrication",
+      "text": "Blender, MeshLab, TouchDesigner"
+    },
+    {
+      "title": "Creative Practice",
+      "text": "Photography, visual storytelling, motion graphics"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Technology",
+      "text": "as a medium for connection, speculation and interaction"
+    },
+    {
+      "title": "Art",
+      "text": "as emotional language and cultural reflection"
+    },
+    {
+      "title": "Games",
+      "text": "as playful, interactive systems for storytelling"
+    },
+    {
+      "title": "Photography",
+      "text": "as a way to record memory, rhythm and atmosphere"
+    },
+    {
+      "title": "Printmaking",
+      "text": "as a tactile counterpoint to the digital that embraces process and imperfection"
+    }
+  ],
+  "jobs": [
+    {
+      "date": "2025.05 – 2025.07",
+      "org": "Fujian Shen Shao’an Lacquer Art Museum",
+      "role": "Design Intern",
+      "points": [
+        "Handled product modeling, materials and lighting renders for realistic, commercially appealing visuals.",
+        "Refined model details, light and shadow for product publicity, exhibition display and online marketing.",
+        "Worked on visual design, poster production and social media."
+      ]
+    },
+    {
+      "date": "2023.12 – 2024.01",
+      "org": "Beijing Moxiaotuo Cultural Technology",
+      "role": "Product Design Intern",
+      "points": [
+        "Drew on traditional Chinese cultural elements for product selection and planning, turning abstract cultural imagery into product concepts for contemporary taste.",
+        "Worked on product positioning, including packaging style and presentation strategy.",
+        "Took part in seal collection and design, interactive experience design and installation, and visual and graphic design."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "date": "Graduated 2026.05",
+      "school": "Parsons School of Design",
+      "detail": "BFA, Design & Technology"
+    }
+  ],
+  "contactPrompt": "Have a project, a collaboration or a role in mind?",
+  "email": "hanx253@newschool.edu",
+  "phone": "+1 718 508 2486",
+  "linkedin": "",
+  "location": "New York",
+  "cv": "/cv.pdf"
+}

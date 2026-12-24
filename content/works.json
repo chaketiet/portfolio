@@ -1,0 +1,432 @@
+{
+  "works": [
+    {
+      "id": "decade",
+      "title": "DeCade",
+      "cat": "Interactive Design",
+      "year": "2025",
+      "date": "Mar–May 2025",
+      "medium": "Mixed media · Interactive installation",
+      "size": "50 × 37 × 2 in",
+      "desc": "DeCade is an interactive installation that turns the act of plugging and unplugging into both mechanism and metaphor, evoking the dreamlike aesthetics of fading arcades and fragile memory. A 7×7 grid of sockets becomes a surreal matrix, filled not with machines but with their lingering characters. Each connection triggers a response, pulling the player deeper into a nostalgic loop that refuses closure.",
+      "cover": "/img/decade/1.webp",
+      "images": [
+        "/img/decade/1.webp",
+        "/img/decade/3.webp",
+        "/img/decade/2.webp",
+        "/img/decade/4.webp",
+        "/img/decade/5.webp",
+        "/img/decade/6.webp",
+        "/img/decade/7.webp"
+      ],
+      "boards": [
+        "/img/decade/boards/1.webp",
+        "/img/decade/boards/2.webp",
+        "/img/decade/boards/3.webp",
+        "/img/decade/boards/4.webp"
+      ],
+      "video": "",
+      "more": "",
+      "featured": 1
+    },
+    {
+      "id": "blind-faith",
+      "title": "Blind Faith",
+      "cat": "Interactive Design",
+      "year": "2025",
+      "date": "May–Jun 2025",
+      "medium": "Mixed media · Interactive installation",
+      "size": "40 × 25 × 25 in",
+      "desc": "Blind Faith invites participants to draw an action, perform it, and receive an “answer” in return. By turning uncertainty, performance, and reward into a ritual, Blind Faith reflects how consumer culture elevates ordinary objects into icons of desire, value, and belief.",
+      "cover": "/img/blind-faith/1-s.webp",
+      "images": [
+        "/img/blind-faith/1.webp",
+        "/img/blind-faith/2.webp",
+        "/img/blind-faith/3.webp",
+        "/img/blind-faith/4.webp",
+        "/img/blind-faith/5.webp",
+        "/img/blind-faith/6.webp",
+        "/img/blind-faith/10.webp",
+        "/img/blind-faith/8.webp",
+        "/img/blind-faith/9.webp"
+      ],
+      "boards": [
+        "/img/blind-faith/boards/1.webp",
+        "/img/blind-faith/boards/2.webp",
+        "/img/blind-faith/boards/3.webp",
+        "/img/blind-faith/boards/4.webp",
+        "/img/blind-faith/boards/5.webp",
+        "/img/blind-faith/boards/6.webp"
+      ],
+      "video": "https://vimeo.com/1141752534?share=copy&fl=sv&fe=ci",
+      "more": "",
+      "featured": 2
+    },
+    {
+      "id": "ripple",
+      "title": "Ripple",
+      "cat": "Interactive Design",
+      "year": "2025",
+      "date": "Sep 2025",
+      "medium": "Digital product · UI/UX design",
+      "size": "",
+      "desc": "A playful app that helps people save water by turning their daily progress into rewards, fish care, and community boss battles.",
+      "cover": "/img/ripple/1.webp",
+      "images": [
+        "/img/ripple/2.webp",
+        "/img/ripple/3.webp",
+        "/img/ripple/4.webp",
+        "/img/ripple/5.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "quest",
+      "title": "Quest",
+      "cat": "Interactive Design",
+      "year": "2023",
+      "date": "May 2023",
+      "medium": "Unity · Game design",
+      "size": "",
+      "desc": "A pixel game set in a divided universe, where the player collects badges and script fragments to resolve a conflict between two forces.",
+      "cover": "/img/quest/1.webp",
+      "images": [
+        "/img/quest/1.webp",
+        "/img/quest/2.webp",
+        "/img/quest/3.webp",
+        "/img/quest/4.webp",
+        "/img/quest/5.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "unboxing-data",
+      "title": "Unboxing Data",
+      "cat": "Interactive Design",
+      "year": "2024",
+      "date": "Apr 2024",
+      "medium": "Web design · Data storytelling",
+      "size": "",
+      "desc": "Unboxing Data is a conceptual digital project that unpacks data trails and digital identities across scales, from personal to global, inviting users to reflect on how mediated information shapes experience, identity, and perception.",
+      "cover": "/img/unboxing-data/1.webp",
+      "images": [
+        "/img/unboxing-data/1.webp",
+        "/img/unboxing-data/2.webp",
+        "/img/unboxing-data/3.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "what-was-taken",
+      "title": "What Was Taken",
+      "cat": "Interactive Design",
+      "year": "2024",
+      "date": "Dec 2024",
+      "medium": "Unity · Game design",
+      "size": "",
+      "desc": "Every level places you inside a different room, each shaped by its own culture, story, and identity. You can observe, rotate, and click the objects around you. Some belong; others feel slightly wrong, out of place and mismatched, quietly breaking the story the room is trying to tell.",
+      "cover": "/img/what-was-taken/1.webp",
+      "images": [
+        "/img/what-was-taken/1.webp",
+        "/img/what-was-taken/2.webp",
+        "/img/what-was-taken/3.webp",
+        "/img/what-was-taken/4.webp",
+        "/img/what-was-taken/5.webp"
+      ],
+      "boards": [
+        "/img/what-was-taken/boards/1.webp",
+        "/img/what-was-taken/boards/2.webp",
+        "/img/what-was-taken/boards/3.webp",
+        "/img/what-was-taken/boards/4.webp",
+        "/img/what-was-taken/boards/5.webp",
+        "/img/what-was-taken/boards/6.webp"
+      ],
+      "video": "https://vimeo.com/1141787361?share=copy&fl=sv&fe=ci",
+      "more": "",
+      "featured": 6
+    },
+    {
+      "id": "the-scent",
+      "title": "The Scent",
+      "cat": "Photography",
+      "year": "2025",
+      "date": "Oct 2025",
+      "medium": "Digital photography · Commercial still life",
+      "size": "6240 × 4160 px",
+      "desc": "An exploration of commercial photography techniques using multiple lighting tools and controlled studio methods.",
+      "cover": "/img/the-scent/2.webp",
+      "images": [
+        "/img/the-scent/1.webp",
+        "/img/the-scent/3.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "crimson",
+      "title": "Crimson",
+      "cat": "Photography",
+      "year": "2025",
+      "date": "Nov 2025",
+      "medium": "Digital photography · Portrait",
+      "size": "4000 × 6000 px",
+      "desc": "Light becomes language here: constructing, erasing, and redefining.",
+      "cover": "/img/crimson/1.webp",
+      "images": [
+        "/img/crimson/2.webp",
+        "/img/crimson/3.webp",
+        "/img/crimson/4.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "outside-inside",
+      "title": "Outside, Inside",
+      "cat": "Photography",
+      "year": "2025",
+      "date": "Dec 2025",
+      "medium": "Digital photography · Still life",
+      "size": "6680 × 5010 px",
+      "desc": "A photographic dialogue between the perfect exterior of fruit and the fragile, intricate world hidden beneath its skin.",
+      "cover": "/img/outside-inside/1.webp",
+      "images": [
+        "/img/outside-inside/2.webp",
+        "/img/outside-inside/3.webp",
+        "/img/outside-inside/4.webp",
+        "/img/outside-inside/5.webp",
+        "/img/outside-inside/6.webp",
+        "/img/outside-inside/7.webp",
+        "/img/outside-inside/8.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "f-r-o-g",
+      "title": "F-R-O-G",
+      "cat": "Printmaking",
+      "year": "2025",
+      "date": "Oct 2025",
+      "medium": "Relief print · Ink on paper",
+      "size": "9 × 12 in",
+      "desc": "A relief print in which the word “frog” is shaped into the form of the animal itself, merging typography and imagery into a single visual structure.",
+      "cover": "/img/f-r-o-g/3.webp",
+      "images": [
+        "/img/f-r-o-g/1.webp",
+        "/img/f-r-o-g/2.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "fssst",
+      "title": "“Fssst”",
+      "cat": "Printmaking",
+      "year": "2025",
+      "date": "Sep 2025",
+      "medium": "Press print · Ink on paper",
+      "size": "8 × 10 in",
+      "desc": "A press print exploring the relationship between sound, text, and image by translating the onomatopoeic “Fssst” into a tactile visual form.",
+      "cover": "/img/fssst/1-s.webp",
+      "images": [
+        "/img/fssst/2-s.webp",
+        "/img/fssst/1.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "steelballrun",
+      "title": "SteelBallRun",
+      "cat": "Printmaking",
+      "year": "2025",
+      "date": "Nov 2025",
+      "medium": "Relief print · Ink on paper",
+      "size": "12 × 16 in",
+      "desc": "A poster print created for JoJo’s Bizarre Adventure Part 7: Steel Ball Run, featuring characters, themes, and visual elements inspired by the series.",
+      "cover": "/img/steelballrun/1.webp",
+      "images": [
+        "/img/steelballrun/2.webp",
+        "/img/steelballrun/3.webp",
+        "/img/steelballrun/1.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "public-installation",
+      "title": "Manhattan Park Pool Club Mural",
+      "cat": "Public Art",
+      "year": "2024",
+      "date": "May 2024",
+      "medium": "Public mural · Team project",
+      "size": "Approx. 8,000 sq ft",
+      "desc": "An 8,000-square-foot mural led by Yuehan (Selina) Ma, exploring the movement and autonomy of water through flowing organic forms and abstract natural patterns.",
+      "cover": "/img/public-installation/1.webp",
+      "images": [
+        "/img/public-installation/2.webp",
+        "/img/public-installation/3.webp",
+        "/img/public-installation/4.webp",
+        "/img/public-installation/5.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "the-structure",
+      "title": "The Structure",
+      "cat": "Sculpture",
+      "year": "2023",
+      "date": "Apr 2023",
+      "medium": "Paper sculpture",
+      "size": "12 × 12 × 12 in",
+      "desc": "A modular paper sculpture constructed entirely from interlocking pieces, without a drop of glue.",
+      "cover": "/img/the-structure/1.webp",
+      "images": [
+        "/img/the-structure/2.webp",
+        "/img/the-structure/3.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "low-poly-human-head",
+      "title": "Low-poly Human Head",
+      "cat": "Sculpture",
+      "year": "2023",
+      "date": "May 2023",
+      "medium": "Glossy paper sculpture",
+      "size": "18 × 10 × 12 in",
+      "desc": "A hand-built low-poly sculpture inspired by Jaume Plensa’s Water’s Soul, exploring form, scale, and materiality through meticulous paper construction and precise folding.",
+      "cover": "/img/low-poly-human-head/1.webp",
+      "images": [
+        "/img/low-poly-human-head/2.webp",
+        "/img/low-poly-human-head/3.webp",
+        "/img/low-poly-human-head/4.webp"
+      ],
+      "boards": [],
+      "video": "",
+      "more": "",
+      "featured": null
+    },
+    {
+      "id": "terra-lucida",
+      "title": "Terra Lucida",
+      "cat": "Multidisciplinary",
+      "year": "2025",
+      "date": "Jul–Aug 2025",
+      "medium": "Research-led design · 3D visualization",
+      "size": "",
+      "desc": "A research-driven project investigating climate-induced displacement and the absence of legal recognition for climate refugees.",
+      "cover": "/img/terra-lucida/1.webp",
+      "images": [
+        "/img/terra-lucida/3.webp",
+        "/img/terra-lucida/2.webp",
+        "/img/terra-lucida/4.webp",
+        "/img/terra-lucida/5.webp",
+        "/img/terra-lucida/6.webp",
+        "/img/terra-lucida/7.webp"
+      ],
+      "boards": [
+        "/img/terra-lucida/boards/1.webp",
+        "/img/terra-lucida/boards/2.webp",
+        "/img/terra-lucida/boards/3.webp",
+        "/img/terra-lucida/boards/4.webp",
+        "/img/terra-lucida/boards/5.webp",
+        "/img/terra-lucida/boards/6.webp",
+        "/img/terra-lucida/boards/7.webp",
+        "/img/terra-lucida/boards/8.webp",
+        "/img/terra-lucida/boards/9.webp",
+        "/img/terra-lucida/boards/10.webp",
+        "/img/terra-lucida/boards/11.webp",
+        "/img/terra-lucida/boards/12.webp",
+        "/img/terra-lucida/boards/13.webp"
+      ],
+      "video": "",
+      "more": "https://hanx253.github.io/Works/tl.html",
+      "featured": 5
+    },
+    {
+      "id": "standardized-identity",
+      "title": "Standardized Identity",
+      "cat": "Multidisciplinary",
+      "year": "2025",
+      "date": "Jan–Mar 2025",
+      "medium": "Mixed media · Character design",
+      "size": "",
+      "desc": "This project uses virtual character design and the symbolic pursuit of “famous painting fragments” to explore how modern individuals interact with social stereotypes. Although many people resist being defined by labels or cultural expectations, the search for identity, validation, and belonging often leads them back into predictable templates that society already recognizes and approves.",
+      "cover": "/img/standardized-identity/1.webp",
+      "images": [
+        "/img/standardized-identity/1.webp",
+        "/img/standardized-identity/3.webp",
+        "/img/standardized-identity/4.webp",
+        "/img/standardized-identity/5.webp",
+        "/img/standardized-identity/2.webp"
+      ],
+      "boards": [
+        "/img/standardized-identity/boards/1.webp",
+        "/img/standardized-identity/boards/2.webp",
+        "/img/standardized-identity/boards/3.webp",
+        "/img/standardized-identity/boards/4.webp",
+        "/img/standardized-identity/boards/5.webp",
+        "/img/standardized-identity/boards/6.webp"
+      ],
+      "video": "https://youtu.be/klIf5wzLIjI",
+      "more": "https://hanx253.github.io/Works/si.html",
+      "featured": 4
+    },
+    {
+      "id": "beyond-the-tank",
+      "title": "Beyond the Tank",
+      "cat": "Multidisciplinary",
+      "year": "2025",
+      "date": "Oct–Dec 2025",
+      "medium": "3D modeling & rendering · Speculative design",
+      "size": "",
+      "desc": "Beyond the Tank is a speculative aquarium experience that reimagines how humans connect with marine life without relying on captivity or performance. Through immersive technologies such as 3D holographic projection and interactive interfaces, it replaces live animal exhibits with digital encounters that preserve wonder while eliminating harm.",
+      "cover": "/img/beyond-the-tank/1.webp",
+      "images": [
+        "/img/beyond-the-tank/1.webp",
+        "/img/beyond-the-tank/3.webp",
+        "/img/beyond-the-tank/2-s.webp",
+        "/img/beyond-the-tank/4.webp",
+        "/img/beyond-the-tank/5.webp",
+        "/img/beyond-the-tank/6.webp"
+      ],
+      "boards": [
+        "/img/beyond-the-tank/boards/1.webp",
+        "/img/beyond-the-tank/boards/2.webp",
+        "/img/beyond-the-tank/boards/3.webp"
+      ],
+      "video": "",
+      "more": "https://hanx253.github.io/Works/btt.html",
+      "featured": 3
+    }
+  ]
+}
