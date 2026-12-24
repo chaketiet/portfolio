@@ -230,7 +230,7 @@ img{display:block;max-width:100%}
 .views-thumb{position:absolute;top:calc(3 * var(--U));left:calc(3 * var(--U));width:calc(46 * var(--U));height:calc(34 * var(--U));border-radius:calc(8 * var(--U));background:#fff;box-shadow:0 1px calc(2 * var(--U)) rgba(0,0,0,.12),0 calc(3 * var(--U)) calc(8 * var(--U)) rgba(0,0,0,.06);transition:transform .45s var(--ease)}
 .views[data-v=list] .views-thumb{transform:translateX(calc(46 * var(--U)))}
 .rack-wrap[hidden],.list[hidden]{display:none}
-.rack-wrap{--S:clamp(calc(220 * var(--U)),calc(380 * var(--u)),calc(900 * var(--U)));--T:calc(var(--S)*.076)}
+.rack-wrap{--S:clamp(calc(220 * var(--U)),calc(360 * var(--u)),calc(900 * var(--U)));--T:calc(var(--S)*.076)}
 @media(min-width:861px){
   #index{--u:calc(var(--U) * .9)}
   #index .head{margin-bottom:calc(40 * var(--u))}
@@ -441,6 +441,11 @@ img{display:block;max-width:100%}
   .bd{margin:0 0 calc(23.04 * var(--U))}
 }
 
+/* section titles sit a little lower; only the titles move, the film and the record rack stay where they are */
+@media(min-width:861px){.feat.v-film .head{transform:translateY(calc(18 * var(--U)))}#index .head{transform:translateY(calc(10 * var(--U)))}}
+/* the work title blocks under the film and the record rack sit a little higher, the same distance from the bottom in both */
+@media(min-width:861px){.feat.v-film .film-info,#index .rack-info{transform:translateY(calc(-14 * var(--U)))}}
+
 /* ---------- easter egg: the door into /cyber ---------- */
 @font-face{font-family:CyMono;src:url(cyber/fonts/share-tech-mono-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
 .egg{display:inline-flex;align-items:center;gap:calc(10 * var(--U));height:calc(20 * var(--U));font:400 calc(12 * var(--U))/1 CyMono,ui-monospace,monospace;letter-spacing:.08em;color:#f2e400;text-transform:lowercase}
@@ -451,7 +456,7 @@ img{display:block;max-width:100%}
 .egg:hover .egg-t,.egg:focus-visible .egg-t{max-width:calc(260 * var(--U));opacity:1}
 .egg:hover .egg-px{animation-duration:.35s}
 @keyframes egg-blink{0%,86%,100%{opacity:1;transform:none}88%{opacity:.2;transform:translateX(calc(3 * var(--U)))}90%{opacity:1;transform:translateX(calc(-2 * var(--U)))}93%{opacity:.4}}
-.egg-hero{position:absolute;left:var(--pad);top:calc(80 * var(--U));z-index:3;height:calc(30 * var(--U));padding:0 calc(12 * var(--U));gap:calc(10 * var(--U));border:1px solid rgba(22,23,27,.28);background:rgba(243,243,239,.55);color:var(--ink);font-size:calc(12.5 * var(--U));letter-spacing:.06em;text-transform:none;backdrop-filter:blur(calc(4 * var(--U)));-webkit-backdrop-filter:blur(calc(4 * var(--U)));transition:background .15s,color .15s,border-color .15s}
+.egg-hero{position:absolute;left:var(--pad);top:calc(74 * var(--U));z-index:3;height:calc(25 * var(--U));padding:0 calc(9 * var(--U));gap:calc(8 * var(--U));border:1px solid rgba(22,23,27,.28);background:rgba(243,243,239,.55);color:var(--ink);font-size:calc(12.5 * var(--U));letter-spacing:.06em;text-transform:none;backdrop-filter:blur(calc(4 * var(--U)));-webkit-backdrop-filter:blur(calc(4 * var(--U)));transition:background .15s,color .15s,border-color .15s}
 .egg-hero .egg-t{max-width:none;opacity:1;font-variant-ligatures:none}
 .egg-hero:hover,.egg-hero:focus-visible{background:#08090c;border-color:#08090c;color:#f2e400;outline:none}
 .egg-hero:hover .egg-t{text-shadow:calc(1.5 * var(--U)) 0 rgba(255,79,74,.9),calc(-1.5 * var(--U)) 0 rgba(76,240,245,.9)}

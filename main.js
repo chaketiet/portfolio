@@ -302,8 +302,8 @@ if (!RM && 'IntersectionObserver' in window) {
       measureFilm();
       const hi = xMax();
       autoTl = gsap.timeline({ onComplete: () => { autoTl = null; } })
-        .to(strip, { x: hi - G.win * 0.2, duration: 1.1, ease: 'power2.out', onUpdate: filmSync })
-        .to(strip, { x: hi, duration: 0.9, ease: 'back.out(1.7)', onUpdate: filmSync }, '+=0.35');
+        .to(strip, { x: hi - G.win * 0.2, duration: 0.7, ease: 'power2.out', onUpdate: filmSync })
+        .to(strip, { x: hi, duration: 0.8, ease: 'back.out(1.5)', onUpdate: filmSync });
       autoTl._peek = true;
     }, 500);
   }, { threshold: 0.6 });
